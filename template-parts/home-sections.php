@@ -5,29 +5,29 @@ use BandabouTheme\Heroicon;
 $listingsUrl = home_url('/' . (defined('CONTABAI_LISTINGS_PAGE_SLUG') ? CONTABAI_LISTINGS_PAGE_SLUG : 'contabai-listings'));
 
 $strip = [
-    ['icon' => 'home', 'bg' => '#E3F2EF', 'color' => '#0B6E6C', 'title' => __('Booked directly with us', 'contabai-bandabou-theme'), 'text' => __('No booking platform in between: you arrange everything directly with the team that knows the villas.', 'contabai-bandabou-theme')],
-    ['icon' => 'map-pin', 'bg' => '#FDF1DC', 'color' => '#B5650A', 'title' => __('Local team in Bandabou', 'contabai-bandabou-theme'), 'text' => __('We live on the island and are there for you, from the key handover to your departure.', 'contabai-bandabou-theme')],
+    ['icon' => 'home', 'bg' => '#E3F2EF', 'color' => '#0B6E6C', 'title' => __('Book directly with Bandabou Curaçao', 'contabai-bandabou-theme'), 'text' => __('From a few days on the island to a longer stay: we are happy to think along with you and help you find a place where you feel at home.', 'contabai-bandabou-theme')],
+    ['icon' => 'map-pin', 'bg' => '#FDF1DC', 'color' => '#B5650A', 'title' => __('A local team ready for you', 'contabai-bandabou-theme'), 'text' => __('We live on Curaçao and are your point of contact from booking to departure. Even for that little beach you would not easily find on your own.', 'contabai-bandabou-theme')],
     ['icon' => 'sun', 'bg' => '#DDF3F3', 'color' => '#0FA3A3', 'title' => __('Made for outdoor living', 'contabai-bandabou-theme'), 'text' => __('A porch, sun loungers and an outdoor dining area at every villa, and a private pool at most of them.', 'contabai-bandabou-theme')],
 ];
 
 $highlights = [
     __('Peace and space', 'contabai-bandabou-theme'),
     __('Beaches nearby', 'contabai-bandabou-theme'),
-    __('Hiking and snorkelling', 'contabai-bandabou-theme'),
+    __('Snorkelling and diving', 'contabai-bandabou-theme'),
     __('Free parking at the villa', 'contabai-bandabou-theme'),
 ];
 
 $reasons = [
-    ['icon' => 'chat-bubble-left-right', 'title' => __('Quick answers on WhatsApp', 'contabai-bandabou-theme'), 'text' => __('A question about the villa, your arrival or a tip for a beach? Just send a message.', 'contabai-bandabou-theme')],
-    ['icon' => 'key', 'title' => __('We welcome you ourselves', 'contabai-bandabou-theme'), 'text' => __('Our team hands you the key and shows you the villa. Check-in from 15:00, check-out until 11:00.', 'contabai-bandabou-theme')],
-    ['icon' => 'shield-check', 'title' => __('Help during your stay', 'contabai-bandabou-theme'), 'text' => __('If something goes wrong, we sort it out. Cleaning during your stay is available on request.', 'contabai-bandabou-theme')],
+    ['icon' => 'map', 'title' => __('Well prepared for your trip', 'contabai-bandabou-theme'), 'text' => __('Before you leave, you receive the route and practical information about your arrival. So you know where to go and can start your stay relaxed.', 'contabai-bandabou-theme')],
+    ['icon' => 'key', 'title' => __('A warm welcome on Curaçao', 'contabai-bandabou-theme'), 'text' => __('Our local team welcomes you at the villa, shows you around and takes time for your first questions. Then it is time to land, unpack and enjoy.', 'contabai-bandabou-theme')],
+    ['icon' => 'shield-check', 'title' => __('Help during your stay', 'contabai-bandabou-theme'), 'text' => __('Do you have a question during your stay, or can we arrange something for you? Our local team on Curaçao is happy to help.', 'contabai-bandabou-theme')],
 ];
 
 $steps = [
-    ['title' => __('Create an account and choose your villa', 'contabai-bandabou-theme'), 'text' => __('Create a free account, find the villa that suits your group and pick your travel dates in the calendar.', 'contabai-bandabou-theme')],
-    ['title' => __('Check the costs', 'contabai-bandabou-theme'), 'text' => __('Before you book, you see the full price of your stay.', 'contabai-bandabou-theme')],
-    ['title' => __('Book your stay', 'contabai-bandabou-theme'), 'text' => __('Confirm your booking online. You book directly with us, no platform in between.', 'contabai-bandabou-theme')],
-    ['title' => __('Personal contact', 'contabai-bandabou-theme'), 'text' => __('After booking, our team gets in touch personally about your arrival, the key handover and any wishes.', 'contabai-bandabou-theme')],
+    ['title' => __('Choose your villa', 'contabai-bandabou-theme'), 'text' => __('Create a free account, choose a villa that suits your group and select your travel dates in the calendar.', 'contabai-bandabou-theme')],
+    ['title' => __('See the price of your stay', 'contabai-bandabou-theme'), 'text' => __('Before booking, you see what your stay costs on the chosen dates.', 'contabai-bandabou-theme')],
+    ['title' => __('Book your stay', 'contabai-bandabou-theme'), 'text' => __('Book online with Bandabou Curaçao. Pay by credit card, iDEAL or bank transfer.', 'contabai-bandabou-theme')],
+    ['title' => __('Prepare your arrival', 'contabai-bandabou-theme'), 'text' => __('After your booking you receive the practical information for your arrival from us. Do you have special wishes? We are happy to think along with you.', 'contabai-bandabou-theme')],
 ];
 
 $pageBg = sanitize_hex_color((string) get_option('bandabou_bg_color', '#FBF5EA')) ?: '#FBF5EA';
@@ -58,7 +58,7 @@ $wave = function (string $fill, string $back = 'transparent', bool $alt = false)
             <div class="max-w-[640px]">
                 <p class="bandabou-eyebrow"><?php esc_html_e('Our villas', 'contabai-bandabou-theme'); ?></p>
                 <h2 class="bandabou-section-title mt-2.5"><?php esc_html_e('Villas across Bandabou', 'contabai-bandabou-theme'); ?></h2>
-                <p class="mt-3.5 text-[17px] leading-[1.6] text-[#5A5348]"><?php esc_html_e('Wake up between green hills and quiet bays on the west side of Curaçao. Find the villa that suits your group.', 'contabai-bandabou-theme'); ?></p>
+                <p class="mt-3.5 text-[17px] leading-[1.6] text-[#5A5348]"><?php esc_html_e('Discover the green hills and quiet bays on the west side of Curaçao. Find the villa that suits your group. Booking several villas for a larger group, or splitting your stay over two houses? We are happy to think along with you.', 'contabai-bandabou-theme'); ?></p>
             </div>
             <a href="<?php echo esc_url($listingsUrl); ?>" class="inline-flex min-h-11 items-center gap-1.5 text-[15px] font-bold text-[color:var(--content-link-color,#0B6E6C)] no-underline"><?php esc_html_e('Explore available villas', 'contabai-bandabou-theme'); ?><?php echo Heroicon::outline('chevron-right', 'w-[18px] h-[18px]'); ?></a>
         </div>
@@ -80,8 +80,8 @@ $wave = function (string $fill, string $back = 'transparent', bool $alt = false)
         <div>
             <p class="bandabou-eyebrow"><?php esc_html_e('About Bandabou', 'contabai-bandabou-theme'); ?></p>
             <h2 class="bandabou-section-title mt-2.5"><?php esc_html_e('The quiet west side of Curaçao', 'contabai-bandabou-theme'); ?></h2>
-            <p class="mt-5 text-[17px] leading-[1.7] text-[color:var(--content-text-color,#3A4A52)]"><?php esc_html_e('Bandabou is the green, hilly west of the island. Here you will find hiking trails through Christoffelpark, small bays with clear water and beaches like Cas Abou, Grote Knip and Playa Lagun, where you can snorkel straight from the shore.', 'contabai-bandabou-theme'); ?></p>
-            <p class="mt-4 text-[17px] leading-[1.7] text-[color:var(--content-text-color,#3A4A52)]"><?php esc_html_e('Our villas are tucked away in the green hills of Bandabou: quiet, close to the beaches, and in the evening a Caribbean sunset from your terrace.', 'contabai-bandabou-theme'); ?></p>
+            <p class="mt-5 text-[17px] leading-[1.7] text-[color:var(--content-text-color,#3A4A52)]"><?php esc_html_e('Bandabou is the green, hilly west of the island. Here you will find hiking trails through Christoffelpark, small bays with clear water and beaches like Cas Abou, Coral Estate, Grote Knip and Playa Lagun, where you can snorkel straight from the shore.', 'contabai-bandabou-theme'); ?></p>
+            <p class="mt-4 text-[17px] leading-[1.7] text-[color:var(--content-text-color,#3A4A52)]"><?php esc_html_e('From our villas you discover Bandabou at your own pace. Taste Curaçao\'s cuisine at a local eatery, grab a terrace for lunch or sit down in the evening for a refined dinner with a sea view.', 'contabai-bandabou-theme'); ?></p>
             <ul class="mt-[26px] grid list-none grid-cols-2 gap-x-6 gap-y-3.5 p-0 text-[15px] font-semibold text-[color:var(--heading-color,#0B4F6C)]">
                 <?php foreach ($highlights as $highlight) : ?>
                     <li class="flex items-center gap-2.5"><span class="flex-none text-[#EE8A12]"><?php echo Heroicon::outline('check', 'w-5 h-5'); ?></span><?php echo esc_html($highlight); ?></li>

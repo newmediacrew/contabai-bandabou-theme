@@ -66,7 +66,7 @@ $aboutPage = function () {
         $items .= '<!-- wp:list-item --><li>' . esc_html($item) . '</li><!-- /wp:list-item -->';
     }
     $content = "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">" . esc_html__('The quiet west side of Curaçao', 'contabai-bandabou-theme') . "</h2>\n<!-- /wp:heading -->\n\n"
-        . "<!-- wp:paragraph -->\n<p>" . esc_html__('Bandabou is the green, hilly west of the island. Here you will find hiking trails through Christoffelpark, small bays with clear water and beaches like Cas Abou, Grote Knip and Playa Lagun, where you can snorkel straight from the shore.', 'contabai-bandabou-theme') . "</p>\n<!-- /wp:paragraph -->\n\n"
+        . "<!-- wp:paragraph -->\n<p>" . esc_html__('Bandabou is the green, hilly west of the island. Here you will find hiking trails through Christoffelpark, small bays with clear water and beaches like Cas Abou, Coral Estate, Grote Knip and Playa Lagun, where you can snorkel straight from the shore.', 'contabai-bandabou-theme') . "</p>\n<!-- /wp:paragraph -->\n\n"
         . "<!-- wp:paragraph -->\n<p>" . esc_html__('Our holiday homes and villas are spread across special places in Bandabou, including Villapark Fontein, Coral Estate, Bario Bandabou in San Sebastian and Cas Abou. Every spot has its own character: from a relaxed stay among the green hills to a villa overlooking the Caribbean Sea. Choose the surroundings and facilities that suit your holiday and enjoy outdoor living on the west side of Curaçao.', 'contabai-bandabou-theme') . "</p>\n<!-- /wp:paragraph -->\n\n"
         . "<!-- wp:list -->\n<ul class=\"wp-block-list\">" . $items . "</ul>\n<!-- /wp:list -->";
 

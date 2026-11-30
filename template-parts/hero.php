@@ -3,9 +3,9 @@
 use BandabouTheme\Heroicon;
 use BandabouTheme\Villas;
 
-$heroEyebrow = (string) get_option('bandabou_hero_eyebrow', __('Villapark Fontein · Bandabou · Curaçao', 'contabai-bandabou-theme'));
-$heroHeading = (string) get_option('bandabou_hero_heading', __('Your villa in peaceful Bandabou', 'contabai-bandabou-theme'));
-$heroSub     = (string) get_option('bandabou_hero_subheading', __('Carefully furnished villas on Villapark Fontein, with views over the hills and the Caribbean Sea. You book directly with us, the local Bandabou Curaçao team.', 'contabai-bandabou-theme'));
+$heroEyebrow = (string) get_option('bandabou_hero_eyebrow', __('Bandabou · Curaçao', 'contabai-bandabou-theme'));
+$heroHeading = (string) get_option('bandabou_hero_heading', __('Your holiday starts in Bandabou', 'contabai-bandabou-theme'));
+$heroSub     = (string) get_option('bandabou_hero_subheading', __('From a charming holiday home to a luxury villa with a sea view: find your ideal stay on the west side of Curaçao. Book directly with Bandabou Curaçao, with personal attention from our local team.', 'contabai-bandabou-theme'));
 
 $badges = [];
 for ($i = 1; $i <= 3; $i++) {

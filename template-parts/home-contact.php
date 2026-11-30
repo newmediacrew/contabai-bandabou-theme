@@ -2,9 +2,8 @@
 
 use BandabouTheme\Heroicon;
 
-$contactPhone   = (string) get_option('bandabou_contact_phone', '+5999 699 6011');
+$contactPhone   = (string) get_option('bandabou_contact_phone', '+599 9 699 6011');
 $contactEmail   = (string) get_option('bandabou_contact_email', 'rental@bandaboucuracao.com');
-$contactAddress = implode(', ', array_filter([(string) get_option('bandabou_contact_address', 'Parallelweg J-8'), (string) get_option('bandabou_contact_city', 'Julianadorp, Curaçao')]));
 $contactWhatsapp = (string) get_option('bandabou_cta_url', 'https://wa.me/59996996011');
 $instagramUrl   = trim((string) get_option('bandabou_social_instagram', 'https://www.instagram.com/bandaboucuracao'));
 $instagramName  = $instagramUrl !== '' ? '@' . basename((string) wp_parse_url($instagramUrl, PHP_URL_PATH)) : '';
@@ -17,16 +16,13 @@ $instagramName  = $instagramUrl !== '' ? '@' . basename((string) wp_parse_url($i
             <p class="mt-4 text-[17px] leading-[1.6] text-[color:var(--content-text-color,#3A4A52)]"><?php esc_html_e('Send us a message or WhatsApp us directly. We usually reply the same day.', 'contabai-bandabou-theme'); ?></p>
             <ul class="mt-8 flex list-none flex-col gap-[18px] p-0 text-[17px]">
                 <?php if ($contactPhone !== '') : ?>
-                    <li class="flex items-center gap-4"><span class="bandabou-contact-icon"><?php echo Heroicon::render('whatsapp', 'brands', 'w-[22px] h-[22px]'); ?></span><a href="<?php echo esc_url($contactWhatsapp); ?>" class="font-semibold text-bandabou-ink no-underline"><?php echo esc_html($contactPhone); ?></a></li>
+                    <li class="flex items-center gap-4"><span class="bandabou-contact-icon"><?php echo Heroicon::render('whatsapp', 'brands', 'w-[22px] h-[22px]'); ?></span><a href="<?php echo esc_url($contactWhatsapp); ?>" class="font-semibold text-bandabou-ink no-underline"><?php echo esc_html($contactPhone . ' · ' . __('Reservations', 'contabai-bandabou-theme')); ?></a></li>
                 <?php endif; ?>
                 <?php if ($contactEmail !== '') : ?>
                     <li class="flex items-center gap-4"><span class="bandabou-contact-icon"><?php echo Heroicon::outline('envelope', 'w-[22px] h-[22px]'); ?></span><a href="mailto:<?php echo esc_attr($contactEmail); ?>" class="font-semibold text-bandabou-ink no-underline"><?php echo esc_html($contactEmail); ?></a></li>
                 <?php endif; ?>
                 <?php if ($instagramName !== '') : ?>
                     <li class="flex items-center gap-4"><span class="bandabou-contact-icon"><?php echo Heroicon::render('instagram', 'brands', 'w-[22px] h-[22px]'); ?></span><a href="<?php echo esc_url($instagramUrl); ?>" target="_blank" rel="noopener noreferrer" class="font-semibold text-bandabou-ink no-underline"><?php echo esc_html($instagramName); ?></a></li>
-                <?php endif; ?>
-                <?php if ($contactAddress !== '') : ?>
-                    <li class="flex items-center gap-4"><span class="bandabou-contact-icon"><?php echo Heroicon::outline('map-pin', 'w-[22px] h-[22px]'); ?></span><span class="font-semibold"><?php echo esc_html($contactAddress); ?></span></li>
                 <?php endif; ?>
             </ul>
         </div>

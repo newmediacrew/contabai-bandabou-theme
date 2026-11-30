@@ -10,17 +10,20 @@ msgstr ""
 msgid "100% width"
 msgstr "100 % de ancho"
 
+msgid "A local team ready for you"
+msgstr "Un equipo local a tu disposición"
+
 msgid "A personal welcome"
 msgstr "Bienvenida personal"
 
 msgid "A porch, sun loungers and an outdoor dining area at every villa, and a private pool at most of them."
 msgstr "Porche, tumbonas y comedor exterior en cada villa, y piscina privada en la mayoría."
 
-msgid "A question about the villa, your arrival or a tip for a beach? Just send a message."
-msgstr "¿Una pregunta sobre la villa, tu llegada o una recomendación de playa? Envíanos un mensaje."
-
 msgid "A strong presentation"
 msgstr "Una presentación cuidada"
+
+msgid "A warm welcome on Curaçao"
+msgstr "Una cálida bienvenida en Curaçao"
 
 msgid "About Bandabou"
 msgstr "Sobre Bandabou"
@@ -28,17 +31,14 @@ msgstr "Sobre Bandabou"
 msgid "About Fontein"
 msgstr "Sobre Fontein"
 
-msgid "Address"
-msgstr "Dirección"
-
 msgid "Advanced"
 msgstr "Avanzado"
 
-msgid "After booking, our team gets in touch personally about your arrival, the key handover and any wishes."
-msgstr "Después de reservar, nuestro equipo se pone en contacto contigo para hablar de tu llegada, la entrega de llaves y lo que necesites."
-
 msgid "After every stay your home is fresh and ready again, and small jobs such as replacing a light bulb are taken care of right away."
 msgstr "Después de cada estancia tu casa vuelve a estar impecable, y pequeños arreglos como cambiar una bombilla los resolvemos enseguida."
+
+msgid "After your booking you receive the practical information for your arrival from us. Do you have special wishes? We are happy to think along with you."
+msgstr "Tras tu reserva te enviamos la información práctica para tu llegada. ¿Tienes deseos especiales? Te asesoramos con gusto."
 
 msgid "All %d photos"
 msgstr "Las %d fotos"
@@ -100,11 +100,14 @@ msgstr "Texto de insignia 3"
 msgid "Bandabou & Fontein"
 msgstr "Bandabou y Fontein"
 
-msgid "Bandabou is the green, hilly west of the island. Here you will find hiking trails through Christoffelpark, small bays with clear water and beaches like Cas Abou, Grote Knip and Playa Lagun, where you can snorkel straight from the shore."
-msgstr "Bandabou es el oeste verde y montañoso de la isla. Aquí encontrarás rutas de senderismo por el Christoffelpark, pequeñas bahías de aguas claras y playas como Cas Abou, Grote Knip y Playa Lagun, donde puedes hacer esnórquel desde la orilla."
+msgid "Bandabou is the green, hilly west of the island. Here you will find hiking trails through Christoffelpark, small bays with clear water and beaches like Cas Abou, Coral Estate, Grote Knip and Playa Lagun, where you can snorkel straight from the shore."
+msgstr "Bandabou es el oeste verde y montañoso de la isla. Aquí encontrarás rutas de senderismo por el Christoffelpark, pequeñas bahías de aguas claras y playas como Cas Abou, Coral Estate, Grote Knip y Playa Lagun, donde puedes hacer esnórquel desde la orilla."
 
 msgid "Bandabou Theme"
 msgstr "Bandabou Theme"
+
+msgid "Bandabou · Curaçao"
+msgstr "Bandabou · Curaçao"
 
 msgid "Base font size"
 msgstr "Tamaño de fuente base"
@@ -115,8 +118,11 @@ msgstr "Playas cercanas"
 msgid "Beautiful photos and a clear description, so guests immediately see what makes your home special."
 msgstr "Fotos bonitas y una descripción clara, para que los huéspedes vean enseguida lo que hace especial tu casa."
 
-msgid "Before you book, you see the full price of your stay."
-msgstr "Antes de reservar, ves el precio completo de tu estancia."
+msgid "Before booking, you see what your stay costs on the chosen dates."
+msgstr "Antes de reservar ves cuánto cuesta tu estancia en las fechas elegidas."
+
+msgid "Before you leave, you receive the route and practical information about your arrival. So you know where to go and can start your stay relaxed."
+msgstr "Antes de salir recibes la ruta e información práctica sobre tu llegada. Así sabes adónde ir y puedes empezar tu estancia con tranquilidad."
 
 msgid "Body font"
 msgstr "Fuente del cuerpo"
@@ -133,11 +139,14 @@ msgstr "Se mantienen la negrita, la cursiva y los enlaces; la barra superior es 
 msgid "Book"
 msgstr "Reservar"
 
+msgid "Book directly with Bandabou Curaçao"
+msgstr "Reserva directamente con Bandabou Curaçao"
+
+msgid "Book online with Bandabou Curaçao. Pay by credit card, iDEAL or bank transfer."
+msgstr "Reserva online con Bandabou Curaçao. Paga con tarjeta de crédito, iDEAL o transferencia bancaria."
+
 msgid "Book your stay"
 msgstr "Reserva tu estancia"
-
-msgid "Booked directly with us"
-msgstr "Reserva directamente con nosotros"
 
 msgid "Bookings and guests"
 msgstr "Reservas y huéspedes"
@@ -169,9 +178,6 @@ msgstr "Respiración"
 msgid "Call-to-action button"
 msgstr "Botón de llamada a la acción"
 
-msgid "Carefully furnished villas on Villapark Fontein, with views over the hills and the Caribbean Sea. You book directly with us, the local Bandabou Curaçao team."
-msgstr "Villas cuidadosamente amuebladas en Villapark Fontein, con vistas a las colinas y al mar Caribe. Reservas directamente con nosotros, el equipo local de Bandabou Curaçao."
-
 msgid "Center"
 msgstr "Centro"
 
@@ -184,9 +190,6 @@ msgstr "Ver disponibilidad"
 msgid "Check now"
 msgstr "Comprobar ahora"
 
-msgid "Check the costs"
-msgstr "Consulta los costes"
-
 msgid "Check-in"
 msgstr "Entrada"
 
@@ -196,8 +199,8 @@ msgstr "Salida"
 msgid "Choose file"
 msgstr "Elegir archivo"
 
-msgid "City"
-msgstr "Ciudad"
+msgid "Choose your villa"
+msgstr "Elige tu villa"
 
 msgid "Classic editor"
 msgstr "Editor clásico"
@@ -223,9 +226,6 @@ msgstr "Texto de la columna %d"
 msgid "Column %d title"
 msgstr "Título de la columna %d"
 
-msgid "Confirm your booking online. You book directly with us, no platform in between."
-msgstr "Confirma tu reserva online. Reservas directamente con nosotros, sin plataformas de por medio."
-
 msgid "Contact"
 msgstr "Contacto"
 
@@ -244,11 +244,8 @@ msgstr "Cubrir"
 msgid "Covered porch of Villa Moreno with a view over green Bandabou"
 msgstr "Porche cubierto de Villa Moreno con vistas al verde Bandabou"
 
-msgid "Create a free account, find the villa that suits your group and pick your travel dates in the calendar."
-msgstr "Crea una cuenta gratuita, encuentra la villa ideal para tu grupo y elige tus fechas en el calendario."
-
-msgid "Create an account and choose your villa"
-msgstr "Crea tu cuenta y elige tu villa"
+msgid "Create a free account, choose a villa that suits your group and select your travel dates in the calendar."
+msgstr "Crea una cuenta gratis, elige una villa que se adapte a tu grupo y selecciona tus fechas de viaje en el calendario."
 
 msgid "Crossfade only"
 msgstr "Solo fundido"
@@ -289,6 +286,12 @@ msgstr "Diagonal"
 msgid "Diagonal drift"
 msgstr "Deriva diagonal"
 
+msgid "Discover the green hills and quiet bays on the west side of Curaçao. Find the villa that suits your group. Booking several villas for a larger group, or splitting your stay over two houses? We are happy to think along with you."
+msgstr "Descubre las colinas verdes y las calas tranquilas del oeste de Curaçao. Encuentra la villa que mejor se adapte a tu grupo. ¿Quieres reservar varias villas para un grupo más grande o repartir tu estancia entre dos casas? Te asesoramos con gusto."
+
+msgid "Do you have a question during your stay, or can we arrange something for you? Our local team on Curaçao is happy to help."
+msgstr "¿Tienes alguna pregunta durante tu estancia o podemos organizarte algo? Nuestro equipo local en Curaçao te ayuda con gusto."
+
 msgid "Do you own a home in Bandabou?"
 msgstr "¿Tienes una vivienda en Bandabou?"
 
@@ -324,6 +327,15 @@ msgstr "Aparcamiento gratuito en la villa"
 
 msgid "from %s"
 msgstr "desde las %s"
+
+msgid "From a charming holiday home to a luxury villa with a sea view: find your ideal stay on the west side of Curaçao. Book directly with Bandabou Curaçao, with personal attention from our local team."
+msgstr "Desde una acogedora casa de vacaciones hasta una villa de lujo con vistas al mar: encuentra tu alojamiento ideal en el oeste de Curaçao. Reserva directamente con Bandabou Curaçao, con la atención personal de nuestro equipo local."
+
+msgid "From a few days on the island to a longer stay: we are happy to think along with you and help you find a place where you feel at home."
+msgstr "Desde unos días en la isla hasta una estancia más larga: te asesoramos con gusto y te ayudamos a encontrar un lugar donde te sientas como en casa."
+
+msgid "From our villas you discover Bandabou at your own pace. Taste Curaçao's cuisine at a local eatery, grab a terrace for lunch or sit down in the evening for a refined dinner with a sea view."
+msgstr "Desde nuestras villas descubres Bandabou a tu propio ritmo. Prueba la cocina de Curaçao en un restaurante local, disfruta de una terraza a la hora de comer o siéntate por la noche a una cena refinada con vistas al mar."
 
 msgid "Get acquainted"
 msgstr "Nos conocemos"
@@ -376,9 +388,6 @@ msgstr "Ayuda durante tu estancia"
 msgid "Hero"
 msgstr "Hero"
 
-msgid "Hiking and snorkelling"
-msgstr "Senderismo y esnórquel"
-
 msgid "Hiking, cycling & diving"
 msgstr "Senderismo, ciclismo y buceo"
 
@@ -390,9 +399,6 @@ msgstr "Cómo funciona"
 
 msgid "How to book"
 msgstr "Cómo reservar"
-
-msgid "If something goes wrong, we sort it out. Cleaning during your stay is available on request."
-msgstr "Si algo va mal, nosotros lo solucionamos. La limpieza durante la estancia está disponible bajo petición."
 
 msgid "Image"
 msgstr "Imagen"
@@ -451,9 +457,6 @@ msgstr "LinkedIn"
 msgid "List your home?"
 msgstr "¿Alquilar tu vivienda?"
 
-msgid "Local team in Bandabou"
-msgstr "Equipo local en Bandabou"
-
 msgid "Locally trusted. Personally arranged."
 msgstr "Confianza local. Atención personal."
 
@@ -505,9 +508,6 @@ msgstr "Noticias"
 msgid "Next"
 msgstr "Siguiente"
 
-msgid "No booking platform in between: you arrange everything directly with the team that knows the villas."
-msgstr "Sin plataformas de reserva de por medio: lo gestionas todo directamente con el equipo que conoce las villas."
-
 msgid "No posts found."
 msgstr "No se han encontrado entradas."
 
@@ -538,17 +538,14 @@ msgstr "Un solo calendario para todo"
 msgid "Our holiday homes and villas are spread across special places in Bandabou, including Villapark Fontein, Coral Estate, Bario Bandabou in San Sebastian and Cas Abou. Every spot has its own character: from a relaxed stay among the green hills to a villa overlooking the Caribbean Sea. Choose the surroundings and facilities that suit your holiday and enjoy outdoor living on the west side of Curaçao."
 msgstr "Nuestras casas vacacionales y villas están repartidas por lugares especiales de Bandabou, como Villapark Fontein, Coral Estate, Bario Bandabou en San Sebastian y Cas Abou. Cada lugar tiene su propio carácter: desde una estancia relajada entre colinas verdes hasta una villa con vistas al mar Caribe. Elige el entorno y los servicios que mejor encajen con tus vacaciones y disfruta de la vida al aire libre en el oeste de Curaçao."
 
-msgid "Our team hands you the key and shows you the villa. Check-in from 15:00, check-out until 11:00."
-msgstr "Nuestro equipo te entrega la llave y te enseña la villa. Entrada a partir de las 15:00, salida hasta las 11:00."
+msgid "Our local team welcomes you at the villa, shows you around and takes time for your first questions. Then it is time to land, unpack and enjoy."
+msgstr "Nuestro equipo local te recibe en la villa, te lo enseña todo y se toma tiempo para tus primeras preguntas. Después, es hora de llegar, deshacer la maleta y disfrutar."
 
 msgid "Our team welcomes your guests, hands over the key and shows them the home."
 msgstr "Nuestro equipo recibe a tus huéspedes, entrega las llaves y les enseña la casa."
 
 msgid "Our villas"
 msgstr "Nuestras villas"
-
-msgid "Our villas are tucked away in the green hills of Bandabou: quiet, close to the beaches, and in the evening a Caribbean sunset from your terrace."
-msgstr "Nuestras villas se esconden entre las verdes colinas de Bandabou: tranquilas, cerca de las playas y, al atardecer, una puesta de sol caribeña desde tu terraza."
 
 msgid "Overlay color"
 msgstr "Color de superposición"
@@ -583,9 +580,6 @@ msgstr "Eslogan"
 msgid "Peace and space"
 msgstr "Paz y espacio"
 
-msgid "Personal contact"
-msgstr "Contacto personal"
-
 msgid "Personal contact, from booking to departure"
 msgstr "Contacto personal, desde la reserva hasta la salida"
 
@@ -600,6 +594,9 @@ msgstr "Posición"
 
 msgid "Powered by Contabai"
 msgstr "Powered by Contabai"
+
+msgid "Prepare your arrival"
+msgstr "Prepara tu llegada"
 
 msgid "Previous"
 msgstr "Anterior"
@@ -621,9 +618,6 @@ msgstr "¿Alguna duda? Escríbenos por WhatsApp"
 
 msgid "Questions? We are happy to help"
 msgstr "¿Dudas? Te ayudamos encantados"
-
-msgid "Quick answers on WhatsApp"
-msgstr "Respuestas rápidas por WhatsApp"
 
 msgid "Radial"
 msgstr "Radial"
@@ -667,6 +661,9 @@ msgstr "¿Sustituir el menú actual por el menú predeterminado? Se perderán tu
 msgid "Replaces the header menu with the default menu in this site's language: Villas, Destinations (the areas with villas), About Bandabou, How to book, Rent out your home and Contact."
 msgstr "Sustituye el menú de la cabecera por el menú predeterminado en el idioma de este sitio: Villas, Destinos (las zonas con villas), Sobre Bandabou, Cómo reservar, Alquila tu casa y Contacto."
 
+msgid "Reservations"
+msgstr "Reservas"
+
 msgid "Restore default design"
 msgstr "Restaurar el diseño predeterminado"
 
@@ -690,6 +687,9 @@ msgstr "Resorts seguros"
 
 msgid "See our other villas too"
 msgstr "Mira también nuestras otras villas"
+
+msgid "See the price of your stay"
+msgstr "Consulta el precio de tu estancia"
 
 msgid "Semibold"
 msgstr "Seminegrita"
@@ -729,6 +729,9 @@ msgstr "Nombre del sitio"
 
 msgid "Size"
 msgstr "Tamaño"
+
+msgid "Snorkelling and diving"
+msgstr "Esnórquel y buceo"
 
 msgid "Socials"
 msgstr "Redes sociales"
@@ -838,17 +841,11 @@ msgstr "Usar las fotos de portada de los alojamientos"
 msgid "Villa and period"
 msgstr "Villa y periodo"
 
-msgid "Villapark Fontein · Bandabou · Curaçao"
-msgstr "Villapark Fontein · Bandabou · Curaçao"
-
 msgid "Villas"
 msgstr "Villas"
 
 msgid "Villas across Bandabou"
 msgstr "Villas por todo Bandabou"
-
-msgid "Wake up between green hills and quiet bays on the west side of Curaçao. Find the villa that suits your group."
-msgstr "Despierta entre colinas verdes y calas tranquilas, en el oeste de Curaçao. Encuentra la villa que mejor se adapte a tu grupo."
 
 msgid "We answer questions, handle bookings and stay in touch with your guests, from their first question until after they leave."
 msgstr "Respondemos preguntas, gestionamos las reservas y mantenemos el contacto con tus huéspedes, desde su primera consulta hasta después de su salida."
@@ -862,8 +859,8 @@ msgstr "Nos ocupamos de los huéspedes"
 msgid "We know every villa and every little beach in Bandabou. That personal contact makes the difference for our guests. Ayo, see you soon on Curaçao!"
 msgstr "Conocemos cada villa y cada playita de Bandabou. Ese contacto personal marca la diferencia para nuestros huéspedes. ¡Ayo, hasta pronto en Curaçao!"
 
-msgid "We live on the island and are there for you, from the key handover to your departure."
-msgstr "Vivimos en la isla y estamos a tu lado, desde la entrega de llaves hasta tu salida."
+msgid "We live on Curaçao and are your point of contact from booking to departure. Even for that little beach you would not easily find on your own."
+msgstr "Vivimos en Curaçao y somos tu punto de contacto desde la reserva hasta tu salida. También para esa pequeña playa que no encontrarías fácilmente por tu cuenta."
 
 msgid "We live on the island and know Bandabou like no one else. Guests book directly with us, with no platform in between, and get personal contact from booking to departure. You notice it in happy guests and a home that is in good hands."
 msgstr "Vivimos en la isla y conocemos Bandabou como nadie. Los huéspedes reservan directamente con nosotros, sin plataformas de por medio, y tienen contacto personal desde la reserva hasta la salida. Se nota en huéspedes satisfechos y en una casa en buenas manos."
@@ -871,8 +868,8 @@ msgstr "Vivimos en la isla y conocemos Bandabou como nadie. Los huéspedes reser
 msgid "We take care of rentals and management: from the photos and the guests to cleaning and maintenance. You enjoy the income."
 msgstr "Nos ocupamos del alquiler y la gestión: desde las fotos y los huéspedes hasta la limpieza y el mantenimiento. Tú disfrutas de los ingresos."
 
-msgid "We welcome you ourselves"
-msgstr "Te recibimos nosotros mismos"
+msgid "Well prepared for your trip"
+msgstr "Bien preparado para tu viaje"
 
 msgid "What this villa offers"
 msgstr "Lo que ofrece esta villa"
@@ -916,6 +913,9 @@ msgstr "Tu disponibilidad está siempre al día, en nuestra propia web y en las 
 msgid "Your holiday home on Curaçao deserves guests who enjoy it as much as you do. We take the rental and management off your hands, from the first photo to the last clean. You keep your peace of mind, we make sure everything runs smoothly."
 msgstr "Tu casa vacacional en Curaçao merece huéspedes que la disfruten tanto como tú. Nos encargamos del alquiler y la gestión, desde la primera foto hasta la última limpieza. Tú mantienes la tranquilidad y nosotros nos aseguramos de que todo funcione."
 
+msgid "Your holiday starts in Bandabou"
+msgstr "Tus vacaciones empiezan en Bandabou"
+
 msgid "Your holiday starts with a place that suits you. From a cosy holiday home among the green hills to a luxury villa with a sea view: we help you choose and are ready for you on Curaçao. Book directly with us and enjoy personal attention, local tips and a warm welcome. This is where your Curaçao begins."
 msgstr "Tus vacaciones empiezan con un lugar hecho a tu medida. Desde una acogedora casa vacacional entre colinas verdes hasta una villa de lujo con vistas al mar: te ayudamos a elegir y te esperamos en Curaçao. Reserva directamente con nosotros y disfruta de atención personalizada, consejos locales y una cálida bienvenida. Aquí empieza tu Curaçao."
 
@@ -927,9 +927,6 @@ msgstr "Tu socio de confianza para una estancia inolvidable en Curaçao."
 
 msgid "Your villa booked in four steps"
 msgstr "Tu villa reservada en cuatro pasos"
-
-msgid "Your villa in peaceful Bandabou"
-msgstr "Tu villa en el tranquilo Bandabou"
 
 msgid "YouTube"
 msgstr "YouTube"
