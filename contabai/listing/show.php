@@ -102,16 +102,14 @@ $reviewsEndpoint  = rest_url('contabai/v1/sanctum/listing/reviews/' . $reviewsLi
             $unavailableDates[] = gmdate('Y-m-d', strtotime($windowFrom . ' +' . $day . ' days'));
         }
     }
-    $prepDays         = (int) ($availability['preparation_days'] ?? 0);
     $occupiedNights   = $availability['unavailable_dates'] ?? [];
+    $prepDates        = $availability['prep_dates'] ?? [];
     $disabledSet      = array_flip($unavailableDates);
     $checkoutOnly     = [];
-    if ($prepDays === 0) {
-        foreach ($occupiedNights as $night) {
-            $prev = gmdate('Y-m-d', strtotime($night . ' -1 day'));
-            if ($windowFrom && $prev >= $windowFrom && ! isset($disabledSet[$prev])) {
-                $checkoutOnly[] = $night;
-            }
+    foreach ($occupiedNights as $night) {
+        $prev = gmdate('Y-m-d', strtotime($night . ' -1 day'));
+        if ($windowFrom && $prev >= $windowFrom && ! isset($disabledSet[$prev])) {
+            $checkoutOnly[] = $night;
         }
     }
     $unavailableDates = array_values(array_diff($unavailableDates, $checkoutOnly));
@@ -283,10 +281,11 @@ $notIncludedBox = $notIncludedRows === '' ? '' :'<div class="mt-4 rounded-xl bg-
                         <button type="button" class="contabai-clear-date" aria-label="<?php esc_attr_e('Clear dates', 'contabai'); ?>"><span class="contabai-clear-date-x"><?php echo \Contabai\Heroicon::outline('x-mark', 'w-3 h-3'); ?></span><?php echo esc_html__('Clear', 'contabai'); ?></button>
                     </template>
                     <div class="mt-5 border-t border-[#F0E6D5] pt-4">
-                        <ul class="m-0! grid list-none! grid-cols-2 gap-x-4 gap-y-2.5 p-0! text-sm text-[#5A5348] sm:grid-cols-3">
+                        <ul class="contabai-cal-legend m-0! grid list-none! gap-x-4 gap-y-2.5 p-0! text-sm text-[#5A5348]">
                             <li class="flex items-center gap-2"><span class="contabai-cal-key is-pick" aria-hidden="true">8</span><?php echo esc_html__('Arrival or departure', 'contabai'); ?></li>
                             <li class="flex items-center gap-2"><span class="contabai-cal-key is-no-pick" aria-hidden="true">8</span><?php echo esc_html__('No arrival or departure', 'contabai'); ?></li>
                             <li class="flex items-center gap-2"><span class="contabai-cal-key is-booked" aria-hidden="true">8</span><?php echo esc_html__('Occupied', 'contabai'); ?></li>
+                            <li class="flex items-center gap-2"><span class="contabai-cal-key is-prep" aria-hidden="true">8</span><?php echo esc_html__('Preparation day', 'contabai'); ?></li>
                         </ul>
                     </div>
                 </div>
@@ -563,6 +562,7 @@ $notIncludedBox = $notIncludedRows === '' ? '' :'<div class="mt-4 rounded-xl bg-
                 cols: 0,
                 disabledDates: <?php echo wp_json_encode($unavailableDates); ?>,   // occupied nights (blocks ∪ bookings, prep-buffer baked in) + arrival lead-time days — from the availability payload
                 occupied: <?php echo wp_json_encode((object) array_fill_keys($occupiedNights, true)); ?>,
+                prep: <?php echo wp_json_encode((object) array_fill_keys($prepDates, true)); ?>,                 // paint only: which occupied nights are preparation days
                 checkoutOnly: <?php echo wp_json_encode((object) array_fill_keys($checkoutOnly, true)); ?>,
                 checkoutOnlyLabel: '<?php echo esc_js(__('Check-out only', 'contabai')); ?>',
                 checkoutOnlyErr: '<?php echo esc_js(__('You can check out on this day, but not arrive. Pick an earlier arrival date.', 'contabai')); ?>',
@@ -571,10 +571,8 @@ $notIncludedBox = $notIncludedRows === '' ? '' :'<div class="mt-4 rounded-xl bg-
                 windowMax: <?php echo wp_json_encode($windowTo); ?>,               // booking horizon (today + booking_window_months), or null
                 minNights: <?php echo $minNights; ?>,
                 maxNights: <?php echo $maxNights; ?>,                               // 0 = no max
-                prepDays: <?php echo $prepDays; ?>,                                 // layover nights after a stay
                 bookableFrom: <?php echo wp_json_encode($bookableFrom); ?>,         // first possible arrival (today + notice days)
                 noArrivalErr: '<?php echo esc_js(sprintf(__('A stay of at least %d nights does not fit from this date. Pick an underlined arrival date.', 'contabai'), $minNights)); ?>',
-                layoverErr: '<?php echo esc_js(__('The host needs time to prepare the home for the next guest. Pick an underlined departure date.', 'contabai')); ?>',
                 nightsLabel: '<?php echo esc_js(__('nights', 'contabai')); ?>',
                 nightLabel: '<?php echo esc_js(__('night', 'contabai')); ?>',
                 rangeErr: '<?php echo esc_js($rangeErrorMsg); ?>',
@@ -637,16 +635,13 @@ $notIncludedBox = $notIncludedRows === '' ? '' :'<div class="mt-4 rounded-xl bg-
                                 dateEl.setAttribute('data-contabai-closed', '');
                                 return;
                             }
-                            let parts = date.split('-').map(Number);
-                            let prev = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2] - 1)).toISOString().slice(0, 10);
-                            if (component.occupied[date] && component.occupied[prev]) {
+                            let morning = component.nightState(component.addDays(date, -1));
+                            let afternoon = component.nightState(date);
+                            if (morning) { dateEl.setAttribute('data-contabai-am', morning); }
+                            if (afternoon) { dateEl.setAttribute('data-contabai-pm', afternoon); }
+                            if (morning && afternoon) {
                                 dateEl.setAttribute('data-contabai-booked', '');
                                 return;
-                            }
-                            if (component.occupied[date]) {
-                                dateEl.setAttribute('data-contabai-arrival', '');
-                            } else if (component.occupied[prev]) {
-                                dateEl.setAttribute('data-contabai-departure', '');
                             }
                             component.markDay(dateEl);
                             if (! component.checkoutOnly[date]) return;
@@ -688,10 +683,6 @@ $notIncludedBox = $notIncludedRows === '' ? '' :'<div class="mt-4 rounded-xl bg-
                         this.rejectRange(cal, this.occupiedErr);
                         return;
                     }
-                    if (! this.nightsFree(lastDate, this.prepDays)) {
-                        this.rejectRange(cal, this.layoverErr);
-                        return;
-                    }
                     this.arrival = firstDate; this.departure = lastDate; this.nights = nights;
                     this.refreshMarks();
                     this.fetchQuote();   // public quote — real price for everyone
@@ -730,15 +721,19 @@ $notIncludedBox = $notIncludedRows === '' ? '' :'<div class="mt-4 rounded-xl bg-
                     }
                     return true;
                 },
+                nightState: function (night) {
+                    if (! this.occupied[night]) return '';
+                    return this.prep[night] ? 'prep' : 'taken';
+                },
                 canArrive: function (date) {
                     if (this.bookableFrom && date < this.bookableFrom) return false;
                     if (this.windowMax && date > this.windowMax) return false;
-                    return this.nightsFree(date, this.minNights) && this.nightsFree(this.addDays(date, this.minNights), this.prepDays);
+                    return this.nightsFree(date, this.minNights);
                 },
                 canDepart: function (arrival, date) {
                     let nights = Math.round((new Date(date) - new Date(arrival)) / 86400000);
                     if (nights < this.minNights || (this.maxNights && nights > this.maxNights)) return false;
-                    return this.nightsFree(arrival, nights) && this.nightsFree(date, this.prepDays);
+                    return this.nightsFree(arrival, nights);
                 },
                 markDay: function (dateEl) {
                     let self = this;
