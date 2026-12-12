@@ -930,3 +930,6 @@ msgstr "Ta villa réservée en quatre étapes"
 
 msgid "YouTube"
 msgstr "YouTube"
+
+msgid "Cookie settings"
+msgstr "Paramètres des cookies"

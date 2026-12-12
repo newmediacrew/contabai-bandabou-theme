@@ -929,3 +929,6 @@ msgstr ""
 
 msgid "YouTube"
 msgstr ""
+
+msgid "Cookie settings"
+msgstr ""

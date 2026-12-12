@@ -59,6 +59,12 @@ foreach ($socialDefs as $def) {
                     <a href="<?php echo esc_url($link['url']); ?>" class="text-[#9FCBD6] no-underline transition hover:text-white"><?php echo esc_html($link['label']); ?></a>
                 </span>
             <?php endforeach; ?>
+            <?php if (function_exists('contabai_google_tag_id') && contabai_google_tag_id() !== '') : ?>
+                <span class="flex items-center gap-x-4">
+                    <span aria-hidden="true">&middot;</span>
+                    <a href="#cookie-settings" class="text-[#9FCBD6] no-underline transition hover:text-white"><?php esc_html_e('Cookie settings', 'contabai-bandabou-theme'); ?></a>
+                </span>
+            <?php endif; ?>
         </span>
         <?php if ($socialLinks !== []) : ?>
             <span class="flex items-center gap-3">
