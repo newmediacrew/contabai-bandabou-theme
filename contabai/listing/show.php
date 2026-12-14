@@ -135,7 +135,7 @@ foreach ($listingCosts as $cost) {
     $costLabel = $cost['label'] ?: ($labels['additional_cost_types'][$cost['type_key']] ?? $cost['type_key']);
     $isPercent = strpos((string) $cost['billing_unit'], 'percent_') === 0;
     $rate      = $isPercent ? number_format(((int) $cost['amount_cents']) / 100, 2, '.', '') . '%' : $moneyLabel($cost['amount_cents']);
-    $unit      = $labels['cost_billing_units'][$cost['billing_unit']] ?? $cost['billing_unit'];
+    $unit      = $labels['cost_billing_units'][$cost['billing_unit'] === 'percent_per_stay' ? 'per_stay' : $cost['billing_unit']] ?? $cost['billing_unit'];
     if (($cost['classification'] ?? '') !== 'mandatory' || in_array($cost['type_key'] ?? '', ['extra_person', 'pet'], true)) {
         if (($cost['type_key'] ?? '') === 'extra_person') {
             $costLabel .= ' (' . sprintf(_n('Above %d guest', 'Above %d guests', $baseGuests, 'contabai'), $baseGuests) . ')';
