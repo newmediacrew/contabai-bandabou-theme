@@ -456,14 +456,25 @@ $notIncludedBox = $notIncludedRows === '' ? '' :'<div class="mt-4 rounded-xl bg-
                 <template x-if="! isLoggedIn">
                     <p class="mt-3 flex items-start gap-1 text-xs text-[#5A5348]"><?php echo \Contabai\Heroicon::outline('lock-closed', 'w-4 h-4 shrink-0'); ?> <?php echo esc_html__('Booking requires a verified account', 'contabai'); ?></p>
                 </template>
-                <dl class="m-0 mt-[18px] flex flex-col gap-2.5 border-t border-[#F0E6D5] pt-[18px] text-[15px]">
-                    <div x-show="nights" x-cloak class="flex justify-between gap-3">
-                        <dt class="text-[color:var(--content-text-color,#3A4A52)]" x-text="nights + ' ' + (nights === 1 ? nightLabel : nightsLabel)"></dt>
-                        <dd class="m-0 font-semibold" x-text="quote ? money(quote.accommodation_cents) : '…'"></dd>
-                    </div>
-                    <?php echo $costList . $depositRow . $totalRow; ?>
-                </dl>
-                <?php echo $notIncludedBox; ?>
+                <div class="mt-[18px] border-t border-[#F0E6D5] pt-[18px] text-[15px]">
+                    <dl class="m-0 flex flex-col gap-2.5">
+                        <div x-show="nights" x-cloak class="flex justify-between gap-3">
+                            <dt class="text-[color:var(--content-text-color,#3A4A52)]" x-text="nights + ' ' + (nights === 1 ? nightLabel : nightsLabel)"></dt>
+                            <dd class="m-0 font-semibold" x-text="quote ? money(quote.accommodation_cents) : '…'"></dd>
+                        </div>
+                    </dl>
+                    <?php if ($costDetails) : ?>
+                        <button type="button" x-on:click="showDetails = ! showDetails" x-bind:aria-expanded="showDetails ? 'true' : 'false'" class="mt-1 flex w-full items-center justify-between gap-2 py-2.5 text-left font-semibold text-[color:var(--heading-color,#0B4F6C)]">
+                            <?php echo esc_html__('Additional costs', 'contabai'); ?>
+                            <span class="transition" x-bind:class="showDetails ? 'rotate-180' : ''"><?php echo \Contabai\Heroicon::outline('chevron-down', 'w-4 h-4'); ?></span>
+                        </button>
+                        <div x-show="showDetails" x-collapse x-cloak>
+                            <dl class="m-0 flex flex-col gap-2.5 pt-2"><?php echo $costList . $depositRow; ?></dl>
+                            <?php echo $notIncludedBox; ?>
+                        </div>
+                    <?php endif; ?>
+                    <dl class="m-0 mt-3 flex flex-col gap-2.5"><?php echo $totalRow; ?></dl>
+                </div>
                 <p class="mt-[18px] text-sm leading-[1.55] text-[#5A5348]"><?php esc_html_e('You book directly with Bandabou Curaçao. After your request you will receive the confirmation and payment details from us.', 'contabai-bandabou-theme'); ?></p>
                 <?php if ($contactPhone !== '') : ?>
                     <a href="<?php echo esc_url($contactWhatsapp); ?>" class="bandabou-outline-button mt-[18px] w-full justify-center gap-2.5 text-center no-underline"><?php echo \BandabouTheme\Heroicon::render('whatsapp', 'brands', 'w-[19px] h-[19px]'); ?><?php esc_html_e('Question? WhatsApp us', 'contabai-bandabou-theme'); ?></a>
