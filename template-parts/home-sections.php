@@ -6,7 +6,7 @@ $listingsUrl = home_url('/' . (defined('CONTABAI_LISTINGS_PAGE_SLUG') ? CONTABAI
 
 $strip = [
     ['icon' => 'home', 'bg' => '#E3F2EF', 'color' => '#0B6E6C', 'title' => __('Book directly with Bandabou Curaçao', 'contabai-bandabou-theme'), 'text' => __('From a few days on the island to a longer stay: we are happy to think along with you and help you find a place where you feel at home.', 'contabai-bandabou-theme')],
-    ['icon' => 'map-pin', 'bg' => '#FDF1DC', 'color' => '#B5650A', 'title' => __('A local team ready for you', 'contabai-bandabou-theme'), 'text' => __('We live on Curaçao and are your point of contact from booking to departure. Even for that little beach you would not easily find on your own.', 'contabai-bandabou-theme')],
+    ['icon' => 'map-pin', 'bg' => '#FDF1DC', 'color' => '#B5650A', 'title' => __('A local team ready for you', 'contabai-bandabou-theme'), 'text' => __('Your holiday starts with personal attention. Our team on Curaçao helps you from your first question until your departure. With a warm welcome, quick and direct contact and local tips, we make your stay just that little bit more special.', 'contabai-bandabou-theme')],
     ['icon' => 'sun', 'bg' => '#DDF3F3', 'color' => '#0FA3A3', 'title' => __('Made for outdoor living', 'contabai-bandabou-theme'), 'text' => __('A porch, sun loungers and an outdoor dining area at every villa, and a private pool at most of them.', 'contabai-bandabou-theme')],
 ];
 

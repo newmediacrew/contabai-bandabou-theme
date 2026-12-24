@@ -859,9 +859,6 @@ msgstr "Wir kümmern uns um die Gäste"
 msgid "We know every villa and every little beach in Bandabou. That personal contact makes the difference for our guests. Ayo, see you soon on Curaçao!"
 msgstr "Wir kennen jede Villa und jeden kleinen Strand in Bandabou. Dieser persönliche Kontakt macht für unsere Gäste den Unterschied. Ayo, bis bald auf Curaçao!"
 
-msgid "We live on Curaçao and are your point of contact from booking to departure. Even for that little beach you would not easily find on your own."
-msgstr "Wir leben auf Curaçao und sind deine Ansprechpartner von der Buchung bis zur Abreise. Auch für das eine Strändchen, das du allein nicht so schnell findest."
-
 msgid "We live on the island and know Bandabou like no one else. Guests book directly with us, with no platform in between, and get personal contact from booking to departure. You notice it in happy guests and a home that is in good hands."
 msgstr "Wir leben auf der Insel und kennen Bandabou wie kein anderer. Gäste buchen direkt bei uns, ohne Plattform dazwischen, und haben persönlichen Kontakt von der Buchung bis zur Abreise. Das merkst du an zufriedenen Gästen und einem Haus, das in guten Händen ist."
 
@@ -918,6 +915,9 @@ msgstr "Dein Urlaub beginnt in Bandabou"
 
 msgid "Your holiday starts with a place that suits you. From a cosy holiday home among the green hills to a luxury villa with a sea view: we help you choose and are ready for you on Curaçao. Book directly with us and enjoy personal attention, local tips and a warm welcome. This is where your Curaçao begins."
 msgstr "Dein Urlaub beginnt mit einem Ort, der zu dir passt. Vom gemütlichen Ferienhaus zwischen grünen Hügeln bis zur luxuriösen Villa mit Meerblick: Wir helfen dir bei der Wahl und sind auf Curaçao für dich da. Buche direkt bei uns und genieße persönliche Betreuung, lokale Tipps und einen herzlichen Empfang. Hier beginnt dein Curaçao."
+
+msgid "Your holiday starts with personal attention. Our team on Curaçao helps you from your first question until your departure. With a warm welcome, quick and direct contact and local tips, we make your stay just that little bit more special."
+msgstr "Dein Urlaub beginnt mit persönlicher Aufmerksamkeit. Unser Team auf Curaçao hilft dir von der ersten Frage bis zu deiner Abreise. Mit einem herzlichen Empfang, kurzen Wegen und lokalen Tipps machen wir deinen Aufenthalt noch ein Stück besonderer."
 
 msgid "Your name"
 msgstr "Dein Name"

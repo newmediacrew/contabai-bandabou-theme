@@ -858,9 +858,6 @@ msgstr ""
 msgid "We know every villa and every little beach in Bandabou. That personal contact makes the difference for our guests. Ayo, see you soon on Curaçao!"
 msgstr ""
 
-msgid "We live on Curaçao and are your point of contact from booking to departure. Even for that little beach you would not easily find on your own."
-msgstr ""
-
 msgid "We live on the island and know Bandabou like no one else. Guests book directly with us, with no platform in between, and get personal contact from booking to departure. You notice it in happy guests and a home that is in good hands."
 msgstr ""
 
@@ -916,6 +913,9 @@ msgid "Your holiday starts in Bandabou"
 msgstr ""
 
 msgid "Your holiday starts with a place that suits you. From a cosy holiday home among the green hills to a luxury villa with a sea view: we help you choose and are ready for you on Curaçao. Book directly with us and enjoy personal attention, local tips and a warm welcome. This is where your Curaçao begins."
+msgstr ""
+
+msgid "Your holiday starts with personal attention. Our team on Curaçao helps you from your first question until your departure. With a warm welcome, quick and direct contact and local tips, we make your stay just that little bit more special."
 msgstr ""
 
 msgid "Your name"
